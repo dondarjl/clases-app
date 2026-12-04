@@ -4,7 +4,7 @@
 
 Esta aplicación permite reservar clases particulares en los huecos libres del calendario de su titular. La gestiona una sola persona, que es la responsable del tratamiento de los datos.
 
-**Responsable:** Javier — contacto: [ESCRIBE AQUÍ TU CORREO]
+**Responsable:** Javier — contacto: jalodobamo@gmail.com
 
 ## Qué datos se tratan
 
